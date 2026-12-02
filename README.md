@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/blind%20judge-40%20wins%20%C2%B7%203%20losses%20%C2%B7%205%20ties-2ea043" alt="Blind judge: 40 wins, 3 losses, 5 ties" />
   <img src="https://img.shields.io/badge/output%20tokens-%E2%88%9247%25-8957e5" alt="Output tokens −47%" />
   <a href="https://github.com/sprintsynergyio/qa-prompt-pack/actions/workflows/eval.yml"><img src="https://github.com/sprintsynergyio/qa-prompt-pack/actions/workflows/eval.yml/badge.svg" alt="prompt-eval" /></a>
+  <a href="https://x.com/sprintsynergyhq"><img src="https://img.shields.io/badge/X-@sprintsynergyhq-000000" alt="Follow on X" /></a>
 </p>
 
 <p align="center">
@@ -25,6 +26,10 @@
 
 <p align="center">
   <a href="#manual-testing-11">Manual testing</a> · <a href="#automation-testing-6">Automation testing</a> · <a href="#industry-16">Industry</a> · <a href="results/results.md">Full results</a> · <a href="#how-it-works">How it works</a> · <a href="https://sprintsynergy.com">SprintSynergy</a>
+</p>
+
+<p align="center">
+  Daily notes on Playwright testing and AI-written test suites: <a href="https://x.com/sprintsynergyhq">@sprintsynergyhq</a>
 </p>
 
 # QA Prompt Pack
